@@ -1,0 +1,17 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@300;400;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.card{
+   @apply bg-white rounded overflow-hidden shadow-md relative; 
+}
+
+.badge{
+    @apply bg-secondary-100 text-secondary-200 uppercase font-body text-xs rounded-full p-2 top-0 ml-2 mt-2 absolute;
+}
+
+.btn{
+    @apply rounded-full py-2 px-3 uppercase text-xs cursor-pointer tracking-wider;
+}
